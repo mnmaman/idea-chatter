@@ -44,6 +44,9 @@ fun HomeScreen() {
                     modifier = Modifier.size(36.dp)
                 )
             }
+        },
+        bottomBar = {
+            BottomNavigation()
         }
     ) {
         Column(modifier = Modifier.padding(it)) {
