@@ -19,10 +19,12 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mnmaman.ideachatter.R
+import com.mnmaman.ideachatter.screen.home.HomeScreen
+
+var currentScreen by mutableStateOf("Signup")
 
 @Composable
-@Preview(showSystemUi = true)
-fun SignupScreen() {
+fun SignupPage() {
     var phoneNumber by remember {
         mutableStateOf("")
     }
@@ -42,7 +44,7 @@ fun SignupScreen() {
             )
 
             Button(
-                onClick = {},
+                onClick = { currentScreen = "Home" },
                 shape = RoundedCornerShape(10.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = colorResource(R.color.app_secondary_color)
@@ -51,5 +53,14 @@ fun SignupScreen() {
                 Text("Continue")
             }
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun SignupScreen() {
+    when (currentScreen) {
+        "Signup" -> SignupPage()
+        "Home" -> HomeScreen()
     }
 }
