@@ -1,0 +1,39 @@
+package com.mnmaman.ideachatter.screen.updates
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.FloatingActionButton
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Scaffold
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.colorResource
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import com.mnmaman.ideachatter.R
+import com.mnmaman.ideachatter.screen.home.BottomNavigation
+
+@Composable
+@Preview(showSystemUi = true)
+fun UpdatesScreen() {
+    Scaffold(floatingActionButton = {
+        FloatingActionButton(
+            {},
+            Modifier.size(48.dp),
+            containerColor = colorResource(R.color.app_secondary_color),
+            contentColor = Color.White
+        ) {
+            Icon(painterResource(R.drawable.icon_camera), "Chat Icon", Modifier.size(32.dp))
+        }
+    }, bottomBar = { BottomNavigation() }, topBar = { TopBar() }) {
+        Column(Modifier.padding(it)) {
+            Spacer(Modifier.height(12.dp))
+            Column(Modifier.padding(it)) { }
+        }
+    }
+}
