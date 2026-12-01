@@ -28,24 +28,24 @@ import com.mnmaman.ideachatter.R
 @Preview(showSystemUi = true)
 fun ChatHistory() {
     Row(
-        modifier = Modifier.padding(5.dp, 2.5.dp),
+        Modifier.padding(5.dp, 2.5.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Image(
             painterResource(R.drawable.profile),
             "Profile Image",
-            modifier = Modifier
+            Modifier
                 .clip(CircleShape)
-                .size(64.dp),
+                .size(48.dp),
             contentScale = ContentScale.Crop
         )
         Spacer(Modifier.height(15.dp))
         Column(Modifier.padding(5.dp)) {
             Row(Modifier.fillMaxWidth(), Arrangement.SpaceBetween) {
-                Text("Full Name", fontSize = 20.sp, fontWeight = FontWeight.Bold)
-                Text("00:00 AM", color = Color.Gray)
+                Text("Full Name", fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                Text("00:00 AM", color = Color.Gray, fontSize = 14.sp)
             }
-            Text("Message", color = Color.Gray, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text("Message", color = Color.Gray, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
