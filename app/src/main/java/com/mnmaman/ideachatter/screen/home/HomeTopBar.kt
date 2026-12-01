@@ -54,8 +54,12 @@ fun HomeTopBar() {
             Icon(painterResource(R.drawable.icon_round_more), "More Icon")
             DropdownMenu(
                 showMenu, { showMenu = false }) {
-                MenuItem("Status Privacy")
-                MenuItem("Create Channel")
+                MenuItem("New group")
+                MenuItem("Broadcast lists")
+                MenuItem("Linked devices")
+                MenuItem("Starred")
+                MenuItem("Read all")
+                MenuItem("Events")
                 MenuItem("Settings")
             }
         }
