@@ -27,7 +27,7 @@ fun UpdatesScreen() {
             containerColor = colorResource(R.color.app_secondary_color),
             contentColor = Color.White
         ) {
-            Icon(painterResource(R.drawable.icon_camera), "Chat Icon", Modifier.size(32.dp))
+            Icon(painterResource(R.drawable.icon_camera), "Chat Icon", Modifier.size(28.dp))
         }
     }, topBar = { TopBar() }) {
         Column(Modifier.padding(it)) {
