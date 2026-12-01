@@ -19,7 +19,7 @@ import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mnmaman.ideachatter.R
-import com.mnmaman.ideachatter.screen.home.HomeScreen
+import com.mnmaman.ideachatter.screen.MainAppScreen
 
 var currentScreen by mutableStateOf("Signup")
 
@@ -44,7 +44,7 @@ fun SignupPage() {
             )
 
             Button(
-                onClick = { currentScreen = "Home" },
+                onClick = { currentScreen = "Main" },
                 shape = RoundedCornerShape(10.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = colorResource(R.color.app_secondary_color)
@@ -61,6 +61,6 @@ fun SignupPage() {
 fun SignupScreen() {
     when (currentScreen) {
         "Signup" -> SignupPage()
-        "Home" -> HomeScreen()
+        "Main" -> MainAppScreen()
     }
 }

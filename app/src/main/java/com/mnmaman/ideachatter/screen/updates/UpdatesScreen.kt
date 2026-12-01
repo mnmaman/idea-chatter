@@ -16,7 +16,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.mnmaman.ideachatter.R
-import com.mnmaman.ideachatter.screen.home.BottomNavigation
 
 @Composable
 @Preview(showSystemUi = true)
@@ -30,7 +29,7 @@ fun UpdatesScreen() {
         ) {
             Icon(painterResource(R.drawable.icon_camera), "Chat Icon", Modifier.size(32.dp))
         }
-    }, bottomBar = { BottomNavigation() }, topBar = { TopBar() }) {
+    }, topBar = { TopBar() }) {
         Column(Modifier.padding(it)) {
             Spacer(Modifier.height(12.dp))
             Column(Modifier.padding(it)) { }
