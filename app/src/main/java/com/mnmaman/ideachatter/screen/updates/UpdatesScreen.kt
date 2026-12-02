@@ -1,7 +1,9 @@
 package com.mnmaman.ideachatter.screen.updates
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
@@ -51,7 +53,18 @@ fun UpdatesScreen() {
                 fontWeight = FontWeight.Bold,
             )
             StatusItem()
+            Spacer(Modifier.height(16.dp))
             HorizontalDivider(color = Color.Gray)
+
+            Text(
+                "Channels",
+                Modifier.padding(12.dp, 4.dp),
+                colorResource(R.color.app_secondary_color),
+                fontSize = 22.sp,
+                fontWeight = FontWeight.Bold,
+            )
+            ChannelsItem()
+            Spacer(Modifier.height(128.dp))
         }
     }
 }
